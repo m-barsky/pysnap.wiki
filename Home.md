@@ -1,0 +1,1 @@
+A command line utility that takes screenshots of your screen, saves them only if there were enough changes
